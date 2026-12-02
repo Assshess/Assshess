@@ -4,6 +4,7 @@
 
 I build offline-first mobile apps and desktop tools, and I upstream the fixes I need.
 I care about the unglamorous parts: sync, permissions, packaging and tests.
+Quality is my motto, no AI slop under my surveillance.
 
 Computer Engineering student at UCAB Guayana, Venezuela.
 
@@ -14,10 +15,7 @@ Computer Engineering student at UCAB Guayana, Venezuela.
 **[KDE Kirigami](https://invent.kde.org/frameworks/kirigami/-/merge_requests/2227)** — monochrome `ImageColors` · `C++` `QML`
 Plasma's "accent color from wallpaper" silently fell back to Breeze blue on black-and-white wallpapers because `ImageColors` returned an empty palette. I fixed the sampling path for monochrome images; the change was reviewed by Marco Martin and merged by Nate Graham in [MR !2227](https://invent.kde.org/frameworks/kirigami/-/merge_requests/2227). Closes [bug 468299](https://bugs.kde.org/show_bug.cgi?id=468299).
 
-**[OPN Login](https://github.com/Assshess/opn-login)** — Android · `Kotlin`
-An unofficial Android app that signs in to the UCAB Guayana captive portal when the phone joins campus Wi-Fi. Foreground service, credentials encrypted with the Android Keystore, one retry per connection, and a pause-on-rejection rule to avoid lockouts. CI runs detekt, lint and unit tests.
-
-**IBRAH** — clinical scoring app · `Flutter` `Supabase` `SQLCipher`
+**SaliLab** — clinical scoring app · `Flutter` `Supabase` `SQLCipher`
 Offline-first patient records and seven clinical calculations for SaliLab, a dental clinic. Encrypted local database, Supabase auth and sync, patient sharing with read/write permissions, PDF reports, and a Spanish/English interface. Private client work.
 
 **macOS-style dock for Plasma 6** — `QML` `C++`
@@ -39,11 +37,10 @@ Built configurable Super+1–9 shortcuts for an existing plasmoid: launch pinned
 
 ### Currently
 
-- Building **IBRAH 1.4** for SaliLab (Flutter, Supabase).
-- Preparing **OPN Login** for its Play Store release.
+- Building **SALILAB 2.0** for Salilab.com (Flutter, Supabase).
 - Contributing to **KDE Kirigami**.
 
-Open to internships and freelance work in mobile, desktop or developer tooling.
+Open to internships and freelance work in mobile, desktop, web, backends, or developer tooling.
 
 ---
 
