@@ -5,7 +5,7 @@
 I build offline-first mobile apps and desktop tools, and I upstream the fixes I need.
 I care about the unglamorous parts: sync, permissions, packaging and tests.
 
-Engineering student at UCAB Guayana, Venezuela.
+Computer Engineering student at UCAB Guayana, Venezuela.
 
 ---
 
